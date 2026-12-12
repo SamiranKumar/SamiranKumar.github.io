@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Personal website: styles
+   Sections: 1 Variables · 2 Base · 3 Hero · 4 Intro · 5 Content · 6 Footer
+   ========================================================================== */
+
+/* 1. Variables ------------------------------------------------------------ */
+:root {
+  --blue-dark: #0a2a5e;
+  --blue: #1656a8;
+  --blue-light: #2d8cf0;
+  --ink: #14161d;
+  --muted: #5a6270;
+  --bg: #f6f8fc;
+  --surface: #ffffff;
+  --border: #d6dbe6;
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(20, 22, 29, 0.07);
+}
+
+/* 2. Base ----------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+section {
+  margin-bottom: 56px;
+}
+
+h2 {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding-bottom: 4px;
+  border-bottom: 3px solid var(--blue-light);
+  color: var(--blue);
+  font-size: 1.6rem;
+}
+
+/* 3. Hero banner ---------------------------------------------------------- */
+/* Height equals one wallpaper tile (352px) so no icon row is ever cropped. */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 352px;
+  padding: 0 24px;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(circle at 80% 30%, rgba(124, 196, 255, 0.25), transparent 45%),
+    linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 55%, var(--blue-light) 100%);
+}
+
+.hero__wallpaper {
+  position: absolute;
+  inset: 0;
+  opacity: 0.17;
+  pointer-events: none;
+  background-image: url("../img/wallpaper.svg");
+  background-position: center;
+  background-repeat: round;
+  background-size: 352px 352px;
+}
+
+.hero__text {
+  position: relative;
+  max-width: 720px;
+  text-align: center;
+  text-shadow: 0 1px 14px rgba(8, 30, 70, 0.35);
+}
+
+.hero__kicker {
+  color: #bfe3ff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+
+.hero__name {
+  margin-top: 6px;
+  font-size: 2.8rem;
+  font-weight: 800;
+}
+
+.hero__role {
+  margin-top: 6px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* 4. Intro ---------------------------------------------------------------- */
+.intro {
+  padding: 44px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid #e3e8f2;
+  text-align: center;
+}
+
+.intro__inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.intro__summary {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 22px;
+  list-style: none;
+}
+
+.chips li {
+  padding: 7px 16px;
+  border: 1px solid #cfd8ea;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--blue);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.button {
+  padding: 8px 18px;
+  border: 1px solid var(--blue);
+  border-radius: 999px;
+  color: var(--blue);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* 5. Content: projects, experience, skills, contact ----------------------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.card__title {
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+
+.card__tag {
+  margin-bottom: 8px;
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.card ul {
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.card__link {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--blue);
+}
+
+.role {
+  margin-bottom: 16px;
+  padding: 18px 22px;
+  border-left: 4px solid var(--blue-light);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.role__title {
+  font-size: 1.05rem;
+}
+
+.role__meta {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.role ul {
+  padding-left: 18px;
+  color: #2c313b;
+  font-size: 0.95rem;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.skills li {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.9rem;
+}
+
+.contact {
+  padding: 32px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: center;
+}
+
+/* 6. Footer --------------------------------------------------------------- */
+.footer {
+  padding: 24px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Small screens: lines wrap, so drop the fixed height and the wallpaper. */
+@media (max-width: 700px) {
+  .hero {
+    height: auto;
+    padding: 64px 20px 56px;
+  }
+
+  .hero__wallpaper {
+    display: none;
+  }
+
+  .hero__name {
+    font-size: 2.1rem;
+  }
+
+  .hero__role {
+    font-size: 1.4rem;
+  }
+}
