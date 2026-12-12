@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samiran Kumar Halder | Senior Mobile Application Developer</title>
+<style>
+  /* Colours: --blue / --blue2 are the brand blues (same as the LinkedIn banner). Change them here to retheme. */
+  :root { --blue:#1656A8; --blue2:#3B8FE0; --ink:#14161D; --muted:#5a6270; --bg:#F6F8FC; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+
+  header h1 { font-size:2.6rem; font-weight:700; }
+  header p.role { font-size:1.2rem; margin-top:8px; opacity:.95; }
+  header p.summary { max-width:720px; margin:20px auto 0; opacity:.9; }
+  nav.links { margin-top:24px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  nav.links a { color:#fff; border:1px solid rgba(255,255,255,.6); border-radius:999px; padding:8px 18px; text-decoration:none; font-size:.95rem; }
+  nav.links a:hover { background:#fff; color:var(--blue); }
+  main { max-width:960px; margin:0 auto; padding:48px 24px; }
+  section { margin-bottom:56px; }
+  h2 { font-size:1.6rem; color:var(--blue); margin-bottom:20px; border-bottom:3px solid var(--blue2); display:inline-block; padding-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+  .card { background:#fff; border-radius:14px; padding:22px; box-shadow:0 6px 18px rgba(20,22,29,.07); }
+  .card h3 { font-size:1.15rem; margin-bottom:6px; }
+  .card .tag { color:var(--blue); font-size:.85rem; font-weight:600; margin-bottom:8px; }
+  .card ul { padding-left:18px; color:var(--muted); font-size:.95rem; }
+  .card a { color:var(--blue); }
+  .exp { background:#fff; border-left:4px solid var(--blue2); border-radius:10px; padding:18px 22px; margin-bottom:16px; }
+  .exp h3 { font-size:1.05rem; }
+  .exp .meta { color:var(--muted); font-size:.9rem; margin-bottom:6px; }
+  .exp ul { padding-left:18px; font-size:.95rem; color:#2c313b; }
+  .skills { display:flex; flex-wrap:wrap; gap:10px; }
+  .skills span { background:#fff; border:1px solid #d6dbe6; border-radius:999px; padding:6px 14px; font-size:.9rem; }
+  .cta { text-align:center; background:#fff; border-radius:14px; padding:32px; }
+  .cta a { display:inline-block; margin:6px; background:var(--blue); color:#fff; padding:10px 20px; border-radius:8px; text-decoration:none; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:24px; }
+
+  header { color:#fff; padding:64px 24px 56px; position:relative; overflow:hidden;
+    background: radial-gradient(circle at 80% 30%, rgba(124,196,255,.25), transparent 45%),
+                linear-gradient(135deg, #0A2A5E 0%, #1656A8 55%, #2D8CF0 100%); }
+  header::before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.08;
+    background-image: radial-gradient(rgba(255,255,255,.9) 1px, transparent 1.2px); background-size:26px 26px; }
+  .hero-text { position:relative; max-width:760px; margin:0 auto; text-align:center; }
+  .kicker { font-size:.95rem; letter-spacing:.2em; color:#BFE3FF; font-weight:600; }
+  header h1 { font-size:2.8rem; font-weight:800; margin-top:6px; }
+  header p.role { font-size:1.8rem; font-weight:700; margin-top:6px; }
+  header p.summary { max-width:680px; margin:14px auto 0; color:#E3F1FF; font-size:1.05rem; }
+  .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:22px; }
+  .chips span { border:1px solid rgba(255,255,255,.4); background:rgba(255,255,255,.12); border-radius:999px; padding:7px 16px; font-size:.95rem; font-weight:600; }
+  nav.links { margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  nav.links a { color:#fff; border:1px solid rgba(255,255,255,.6); border-radius:999px; padding:8px 18px; text-decoration:none; font-size:.95rem; }
+  nav.links a:hover { background:#fff; color:var(--blue); }
+
+
+  header.hero { color:#fff; padding:64px 24px 56px; position:relative; overflow:hidden;
+    background: radial-gradient(circle at 80% 30%, rgba(124,196,255,.25), transparent 45%),
+                linear-gradient(135deg, #0A2A5E 0%, #1656A8 55%, #2D8CF0 100%); }
+  .hero-text { position:relative; max-width:880px; margin:0 auto; text-align:center; }
+  .kicker { font-size:.95rem; letter-spacing:.2em; color:#BFE3FF; font-weight:600; }
+  header.hero h1 { font-size:2.8rem; font-weight:800; margin-top:6px; }
+  header.hero p.role { font-size:1.8rem; font-weight:700; margin-top:6px; }
+  header.hero p.summary { max-width:680px; margin:14px auto 0; color:#E3F1FF; font-size:1.05rem; }
+  .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:22px; }
+  .chips span { border:1px solid rgba(255,255,255,.4); background:rgba(255,255,255,.12); border-radius:999px; padding:7px 16px; font-size:.95rem; font-weight:600; }
+  header.hero nav.links { margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  header.hero nav.links a { color:#fff; border:1px solid rgba(255,255,255,.6); border-radius:999px; padding:8px 18px; text-decoration:none; font-size:.95rem; }
+  header.hero nav.links a:hover { background:#fff; color:var(--blue); }
+
+
+  header.hero { padding:96px 24px 80px; }
+  header.hero .hero-text { max-width:720px; }
+  header.hero h1 { font-size:3rem; }
+  header.hero p.role { font-size:1.6rem; }
+  section.intro { background:#fff; padding:44px 24px; border-bottom:1px solid #e3e8f2; }
+  .intro-inner { max-width:880px; margin:0 auto; text-align:center; }
+  .intro .summary { color:var(--muted); font-size:1.08rem; max-width:720px; margin:0 auto; }
+  .intro .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:22px; }
+  .intro .chips span { border:1px solid #cfd8ea; background:#F6F8FC; color:var(--blue); border-radius:999px; padding:7px 16px; font-size:.92rem; font-weight:600; }
+  .intro nav.links { margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .intro nav.links a { color:var(--blue); border:1px solid var(--blue); border-radius:999px; padding:8px 18px; text-decoration:none; font-size:.95rem; }
+  .intro nav.links a:hover { background:var(--blue); color:#fff; }
+  header.hero { height:352px; padding:0 24px; display:flex; align-items:center; justify-content:center; }
+    display:grid; grid-template-rows:repeat(4, 64px); grid-auto-flow:column; grid-auto-columns:64px; gap:14px; }
+
+  /* WhatsApp-style wallpaper: light line-icon pattern over the whole banner, whole tiles only (nothing cropped) */
+  header.hero { padding:104px 24px 96px; }
+  .hero-art { position:absolute; inset:0; pointer-events:none; opacity:.17;
+    background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22440%22%20height%3D%22440%22%20viewBox%3D%220%200%20440%20440%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate%2823%2023%29%20rotate%28-14%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M11%2030a13%2013%200%200%201%2026%200z%22/%3E%3Cpath%20d%3D%22M16%2019l-4-6M32%2019l4-6%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2225%22%20r%3D%221.6%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2225%22%20r%3D%221.6%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2211%22%20y%3D%2232%22%20width%3D%2226%22%20height%3D%2211%22%20rx%3D%223%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28143%2028%29%20rotate%2810%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2211%22%20width%3D%2228%22%20height%3D%2220%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M5%2034h38l-3%204H8z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2883%2093%29%20rotate%28-6%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M25%2014c1-4%204-6%207-6%200%203-2%206-6%206%22/%3E%3Cpath%20d%3D%22M24%2017c-3-2-12-2-12%209%200%209%206%2016%209%2016%202%200%202-1%203-1s1%201%203%201c3%200%209-7%209-16%200-11-9-11-12-9z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2828%20153%29%20rotate%2816%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%2215%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2238%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M21%2038h6%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28148%20148%29%20rotate%28-10%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M15%209l22%2015-22%2015z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28243%2023%29%20rotate%2810%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M17%2015l-9%209%209%209M31%2015l9%209-9%209M27%2011l-6%2026%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28363%2028%29%20rotate%28-6%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%229%22/%3E%3Cpath%20d%3D%22M18%2033l6-15%206%2015M20%2028h8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28303%2093%29%20rotate%2816%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%226%22%20y%3D%2210%22%20width%3D%2236%22%20height%3D%2224%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M18%2040h12M24%2034v6%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28248%20153%29%20rotate%28-10%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M13%2018h22a9%209%200%200%201%209%209l-2%208a5%205%200%200%201-9%201l-3-5H18l-3%205a5%205%200%200%201-9-1l-2-8a9%209%200%200%201%209-9z%22/%3E%3Cpath%20d%3D%22M14%2024v8M10%2028h8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28368%20148%29%20rotate%28-14%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2211%22%20width%3D%2228%22%20height%3D%2220%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M5%2034h38l-3%204H8z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2823%20243%29%20rotate%28-6%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M25%2014c1-4%204-6%207-6%200%203-2%206-6%206%22/%3E%3Cpath%20d%3D%22M24%2017c-3-2-12-2-12%209%200%209%206%2016%209%2016%202%200%202-1%203-1s1%201%203%201c3%200%209-7%209-16%200-11-9-11-12-9z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28143%20248%29%20rotate%2816%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M15%209l22%2015-22%2015z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2883%20313%29%20rotate%28-10%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M11%2030a13%2013%200%200%201%2026%200z%22/%3E%3Cpath%20d%3D%22M16%2019l-4-6M32%2019l4-6%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2225%22%20r%3D%221.6%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2225%22%20r%3D%221.6%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2211%22%20y%3D%2232%22%20width%3D%2226%22%20height%3D%2211%22%20rx%3D%223%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2828%20373%29%20rotate%28-14%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M24%207a10%2010%200%200%201%206%2018v5H18v-5A10%2010%200%200%201%2024%207z%22/%3E%3Cpath%20d%3D%22M19%2035h10M21%2040h6%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28148%20368%29%20rotate%2810%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%2215%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2238%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M21%2038h6%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28243%20243%29%20rotate%2816%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%226%22%20y%3D%2210%22%20width%3D%2236%22%20height%3D%2224%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M18%2040h12M24%2034v6%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28363%20248%29%20rotate%28-10%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M17%2015l-9%209%209%209M31%2015l9%209-9%209M27%2011l-6%2026%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28303%20313%29%20rotate%28-14%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2211%22%20width%3D%2228%22%20height%3D%2220%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M5%2034h38l-3%204H8z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28248%20373%29%20rotate%2810%2022%2022%29%20scale%280.9167%29%22%3E%3Cpath%20d%3D%22M25%2014c1-4%204-6%207-6%200%203-2%206-6%206%22/%3E%3Cpath%20d%3D%22M24%2017c-3-2-12-2-12%209%200%209%206%2016%209%2016%202%200%202-1%203-1s1%201%203%201c3%200%209-7%209-16%200-11-9-11-12-9z%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28368%20368%29%20rotate%28-6%2022%2022%29%20scale%280.9167%29%22%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%229%22/%3E%3Cpath%20d%3D%22M18%2033l6-15%206%2015M20%2028h8%22/%3E%3C/g%3E%3C/svg%3E"); background-size:352px 352px; background-repeat:round; background-position:center; }
+  header.hero .hero-text { text-shadow:0 1px 14px rgba(8,30,70,.35); }
+  @media (max-width:700px) { header.hero { height:auto; min-height:0; padding:64px 20px 56px; } .hero-art { display:none; } }
+</style>
+</head>
+<body>
+
+<!-- ===== 1. HERO BANNER: name + role only. Wallpaper pattern is a CSS background (.hero-art). ===== -->
+<header class="hero">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="kicker">SENIOR ANDROID &amp; KOTLIN MULTIPLATFORM ENGINEER</p>
+    <h1>Samiran Kumar Halder</h1>
+    <p class="role">Android &amp; iOS Mobile Apps</p>
+  </div>
+</header>
+
+<!-- ===== 2. INTRO: summary, skill chips, links ===== -->
+<section class="intro">
+  <div class="intro-inner">
+    <p class="summary">Native and cross-platform apps for Android and iOS. Experienced in real-time communication, media streaming and backend services with Node.js and Spring Boot.</p>
+    <div class="chips">
+      <span>Kotlin</span><span>Jetpack Compose</span><span>Kotlin Multiplatform</span><span>Compose Multiplatform</span>
+      <span>WebRTC</span><span>Firebase</span><span>Clean Architecture</span><span>Unit Testing</span>
+    </div>
+    <nav class="links">
+      <a href="https://www.linkedin.com/in/samirankumar11/">LinkedIn</a>
+      <a href="https://github.com/SamiranKumar">GitHub</a>
+      <a href="mailto:samirankumar11@gmail.com">Email</a>
+    </nav>
+  </div>
+</section>
+
+<main>
+
+<!-- ===== 3. PROJECTS: one .card per project. Add a new card to add a project. ===== -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Medico</h3>
+      <p class="tag">Healthcare app · Android & iOS</p>
+      <ul>
+        <li>Kotlin Multiplatform with MVVM and Clean Architecture</li>
+        <li>Video and audio consultations with WebRTC and Socket.io</li>
+        <li>Connection time cut from 10–15s to 2–5s</li>
+      </ul>
+      <p style="margin-top:10px"><a href="https://play.google.com/store/apps/details?id=bio.medico.patient">Google Play</a></p>
+    </div>
+    <div class="card">
+      <h3>Cinematic</h3>
+      <p class="tag">OTT streaming · Android, iOS, Android TV</p>
+      <ul>
+        <li>Smooth streaming and a custom player with picture-in-picture</li>
+        <li>Protected streams and screen-recording protection</li>
+        <li>Built the Cinematic SDK, integrated into the MyGP app</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Rayder</h3>
+      <p class="tag">Ride-sharing · Android</p>
+      <ul>
+        <li>User, Driver and Fleet apps</li>
+        <li>Real-time driver and passenger location on the map</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Rail Tottho (রেল তথ্য)</h3>
+      <p class="tag">Bangladesh Railway information · Android</p>
+      <ul>
+        <li>Train schedules for Mail, Commuter, Local and Intercity trains</li>
+      </ul>
+      <p style="margin-top:10px"><a href="https://play.google.com/store/apps/details?id=com.skh.appsghor.railinfo">Google Play</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. EXPERIENCE: one .exp block per role, newest first ===== -->
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="exp">
+    <h3>Senior Mobile Application Developer</h3>
+    <p class="meta">Live Technologies Ltd · Dhaka · Jan 2023 – Present</p>
+    <ul>
+      <li>Architected Medico in Kotlin Multiplatform for Android and iOS</li>
+      <li>Leading the migration of Cinematic to Compose Multiplatform</li>
+      <li>Lead the Android team and keep the team aligned with BDD practices</li>
+    </ul>
+  </div>
+  <div class="exp">
+    <h3>Mobile Application Developer</h3>
+    <p class="meta">Live Technologies Ltd · Dhaka · Mar 2019 – Dec 2022</p>
+    <ul>
+      <li>Built Cinematic, an OTT streaming app for Android</li>
+      <li>Built the Cinematic SDK (2021–2022)</li>
+    </ul>
+  </div>
+  <div class="exp">
+    <h3>Software Engineer (Android)</h3>
+    <p class="meta">Rayder Rideshare Enterprise Inc Ltd · Dhaka · Sep 2017 – Mar 2019</p>
+    <ul>
+      <li>Built the Rayder User, Driver and Fleet ride-sharing apps</li>
+    </ul>
+  </div>
+  <div class="exp">
+    <h3>Founder and Developer</h3>
+    <p class="meta">Apps Ghor · Self-employed · Apr 2015 – Present</p>
+    <ul>
+      <li>Founded Apps Ghor; published Rail Tottho on Google Play</li>
+      <li>Backend services and REST APIs with Node.js, PostgreSQL and Spring Boot</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 5. SKILLS: one <span> per skill ===== -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Kotlin</span><span>Kotlin Multiplatform</span><span>Jetpack Compose</span><span>Compose Multiplatform</span>
+    <span>Android</span><span>MVVM</span><span>Clean Architecture</span><span>WebRTC</span><span>Socket.io</span>
+    <span>Firebase</span><span>Room</span><span>Node.js</span><span>Spring Boot</span><span>PostgreSQL</span>
+    <span>REST APIs</span><span>Unit Testing</span><span>Git</span>
+  </div>
+</section>
+
+<!-- ===== 6. CONTACT ===== -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="cta">
+    <p>Open to remote Android, Kotlin Multiplatform and backend roles.</p>
+    <a href="https://www.linkedin.com/in/samirankumar11/">LinkedIn</a>
+    <a href="https://github.com/SamiranKumar">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  © Samiran Kumar Halder · Dhaka, Bangladesh
+</footer>
+
+</body>
+</html>
